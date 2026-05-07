@@ -25,7 +25,8 @@ SECRET_KEY = 'django-insecure-l$co88(5oz+z3frcnx**sn2flx+3z$son9@3p1@*3=cp@^19r6
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+# The asterisk '*' tells Django to allow connections from any URL (easiest for assignments)
+ALLOWED_HOSTS = ['web-production-db476.up.railway.app', 'localhost', '127.0.0.1', '*']
 
 
 # Application definition
